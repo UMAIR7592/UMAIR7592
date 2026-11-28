@@ -3,12 +3,12 @@
 
 # Muhammad Umair
 
-**Artificial Intelligence Engineer**  
-*Machine Learning Systems · Intelligent Software · Algorithmic Design*
+### Artificial Intelligence Engineer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umair-me/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://www.umairimran.codes/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ui9090er@gmail.com)
+**Machine Learning | Intelligent Systems | Algorithm Design**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Professional_Profile-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umair-me/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ui9090er@gmail.com)
 
 </div>
 
