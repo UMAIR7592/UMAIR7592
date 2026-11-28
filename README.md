@@ -143,8 +143,7 @@ I am open to collaboration on:
 - Open-source AI initiatives
 
 **Email:** ui9090er@gmail.com  
-**LinkedIn:** https://www.linkedin.com/in/muhammad-shoaib-me  
-**Portfolio:** https://www.umairimran.codes  
+**LinkedIn:** https://www.linkedin.com/in/umair-me
 
 ---
 
