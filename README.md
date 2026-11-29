@@ -114,6 +114,33 @@ A **scientific computation engine** capable of evaluating human-readable mathema
 
 This project reflects strong **algorithmic reasoning** and structured problem decomposition.
 
+ 
+## ⚡ Parameterized ALU Design — Verilog HDL
+
+**[View Repository →](YOUR_ALU_REPOSITORY_LINK)**
+
+A **parameterized Arithmetic Logic Unit (ALU)** designed using Verilog HDL for FPGA-based digital systems. The design implements 16 operations across arithmetic, logical, shifting, and comparison categories through a modular hardware architecture.
+
+### Key Engineering Contributions
+
+- **Parameterized Hardware Design** — Configurable data width for reusable ALU architecture.
+- **Arithmetic Operations** — Addition, subtraction, increment, and decrement.
+- **Logical Operations** — AND, OR, XOR, NOT, NAND, NOR, and XNOR.
+- **Shift Operations** — Logical left, logical right, and arithmetic right shifting.
+- **Comparison Operations** — Signed and unsigned comparison.
+- **Status Flag Generation** — Zero, Carry, and Overflow flags.
+- **Modular RTL Architecture** — Separate functional units for structured hardware design.
+- **Simulation & Verification** — Functional testing using QuestaSim.
+
+### Core Technologies
+
+`Verilog HDL` `Xilinx Vivado` `QuestaSim` `Nexys A7 FPGA` `Digital Logic Design` `RTL Design`
+
+This project demonstrates **digital system design, hardware-level problem-solving, modular architecture, and FPGA development** through a configurable 16-operation ALU.
+
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Explore_Repository-181717?style=for-the-badge&logo=github)](YOUR_ALU_REPOSITORY_LINK)
+
+
 ---
 
 ## GitHub Metrics
