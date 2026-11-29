@@ -47,8 +47,9 @@ I work extensively with **logic-intensive systems, applied machine learning, and
 ### Programming & Algorithm Engineering
 - **C++** — performance-focused and logic-heavy systems
 - **Python** — AI, ML pipelines, and automation
+- **Libraries** - NUMPY , PANDAS , MATPLOTLIB , SEA BORN
 - Data Structures and Algorithms
-- Mathematical and Scientific Computing
+- Mathematical and Scientific Computing 
 - Expression Parsing and Symbolic Evaluation
 
 ### AI Systems & Backend Integration
@@ -60,7 +61,6 @@ I work extensively with **logic-intensive systems, applied machine learning, and
 
 ### Engineering Tools & Environment
 - Git & GitHub
-- Linux-based development
 - Docker (foundational)
 - File Handling and Persistent Storage
 - Console and system-level applications
