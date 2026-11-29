@@ -1,174 +1,201 @@
-
+ 
 <div align="center">
 
 # Muhammad Umair
 
-### Artificial Intelligence Engineer
+### Artificial Intelligence & Machine Learning Engineer
 
-**Machine Learning | Intelligent Systems | Algorithm Design**
+**Intelligent Systems · Machine Learning · Algorithm Engineering · Digital Design**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umair-me/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:2025sai090@student.uet.edu.pk)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umair-me/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:2025sai090@student.uet.edu.pk)
+[![GitHub](https://img.shields.io/badge/GitHub-UMAIR7592-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/UMAIR7592)
 
 </div>
 
+---
+
+## Professional Profile
+
+I am an **Artificial Intelligence student at the University of Engineering and Technology (UET), Lahore**, focused on developing a strong foundation in artificial intelligence, machine learning, and software engineering.
+
+My work combines **algorithmic problem-solving, mathematical reasoning, and structured software development**. I enjoy translating complex concepts into practical implementations, with an emphasis on correctness, maintainability, and efficient system design.
+
+My technical interests include:
+
+- Developing and understanding machine learning algorithms.
+- Designing intelligent and logic-driven software systems.
+- Applying data structures, algorithms, and mathematical concepts.
+- Building modular, maintainable, and reliable applications.
+- Exploring the intersection of AI, software engineering, and digital hardware.
 
 ---
 
-## Executive Profile
-
-I am an **Artificial Intelligence Engineer** with a strong focus on **building precise, reliable, and maintainable intelligent systems**. My expertise lies in converting theoretical AI and machine learning concepts into **well-architected software solutions** that operate correctly under real-world constraints.
-
-My engineering philosophy prioritizes:
-- Algorithmic correctness over experimentation
-- System clarity over unnecessary complexity
-- Long-term maintainability over short-term results
-
-I work extensively with **logic-intensive systems, applied machine learning, and AI-assisted computation**, where correctness, interpretability, and structure are critical.
-
----
-
-## Areas of Expertise
+## Technical Expertise
 
 ### Artificial Intelligence & Machine Learning
 - Supervised and Unsupervised Learning
 - Classical Machine Learning Algorithms
 - Feature Engineering and Model Evaluation
-- Rule-Based and Decision-Oriented Systems
+- Regression and Classification
+- Decision Trees, KNN, and Naive Bayes
 - Explainable AI (XAI) Fundamentals
 
 ### Deep Learning & Frameworks
 - TensorFlow
 - PyTorch
-- scikit-learn
+- Scikit-learn
 - Neural Network Fundamentals
 - Model Training, Validation, and Inference
 
-### Programming & Algorithm Engineering
-- **C++** — performance-focused and logic-heavy systems
-- **Python** — AI, ML pipelines, and automation
-- **Libraries** - NUMPY , PANDAS , MATPLOTLIB , SEA BORN
+### Programming & Data Science
+- **C++** — Object-Oriented Programming and algorithmic development
+- **Python** — Data analysis, machine learning, and computational tasks
+- **NumPy** — Numerical computing
+- **Pandas** — Data manipulation and analysis
+- **Matplotlib** — Data visualization
+- **Seaborn** — Statistical data visualization
+- SQL and Database Fundamentals
 - Data Structures and Algorithms
-- Mathematical and Scientific Computing 
-- Expression Parsing and Symbolic Evaluation
 
-### AI Systems & Backend Integration
+### Software Engineering & Backend
 - FastAPI
 - Django
-- RESTful API Design
-- AI Model Integration Concepts
-- Modular and scalable architecture patterns
+- REST API Fundamentals
+- Modular Software Architecture
+- File Handling and Data Persistence
+- Input Validation and Error Handling
 
-### Engineering Tools & Environment
-- Git & GitHub
-- Docker (foundational)
-- File Handling and Persistent Storage
-- Console and system-level applications
+### Digital Design & Engineering Tools
+- Verilog HDL
+- Digital Logic Design
+- RTL Design Fundamentals
+- Xilinx Vivado
+- QuestaSim
+- Nexys A7 FPGA
+- Git and GitHub
+- Docker Fundamentals
 
 ---
 
 ## Selected Engineering Projects
 
-### Vehicle Rental Management System — C++
-**Repository:** https://github.com/UMAIR7592/Vehichle-Rental-System.git  
+### 1. Parameterized ALU Design — Verilog HDL
 
-A **logic-driven management system** modeling real-world vehicle rental operations using structured C++ design.
+**[View Repository →](https://github.com/UMAIR7592/Parameterized_ARITHMETIC_LOGIC_UNIT)**
+
+A parameterized **Arithmetic Logic Unit (ALU)** developed using Verilog HDL for digital hardware applications. The design focuses on modular RTL architecture and supports 16 operations across arithmetic, logical, shifting, and comparison categories.
 
 **Key Engineering Contributions**
-- Hierarchical vehicle and model architecture
-- Dynamic rental pricing computation
-- Damage assessment and penalty enforcement
-- Persistent storage via file handling
-- Modular and extensible codebase
 
-**Core Competencies Demonstrated**  
-Algorithmic logic · Data persistence · System modeling · Software structure
+- **Parameterized Architecture:** Configurable data width for hardware reusability.
+- **Arithmetic Operations:** Addition, subtraction, increment, and decrement.
+- **Logical Operations:** AND, OR, XOR, NOT, NAND, NOR, and XNOR.
+- **Shift Operations:** Logical left, logical right, and arithmetic right shifts.
+- **Comparison Operations:** Signed and unsigned comparisons.
+- **Status Flags:** Zero, Carry, and Overflow flag generation.
+- **Modular RTL Design:** Functional decomposition into separate hardware units.
+- **Simulation:** Functional verification using QuestaSim.
+
+**Technologies:** `Verilog HDL` `Xilinx Vivado` `QuestaSim` `Nexys A7 FPGA` `RTL Design`
 
 ---
 
-### Three-Player Tic Tac Toe Engine — C++
-**Repository:** https://github.com/UMAIR7592/Tic-Tac-Toe-Game-3-players.git  
+### 2. AI-Inspired Scientific Calculator — C++
 
-An advanced **game logic engine** extending the classical Tic Tac Toe algorithm to support three players.
+**[View Repository →](https://github.com/UMAIR7592/AI--SIENTIFIC--CALUCLATOR)**
+
+A scientific computation engine developed in C++ to evaluate human-readable mathematical expressions while maintaining mathematical precedence and structured evaluation rules.
 
 **Key Engineering Contributions**
-- Deterministic turn scheduling
-- Robust input validation
-- Custom win and draw evaluation logic
-- Clear separation of game state and control logic
 
-This project demonstrates the ability to **adapt classical algorithms to non-trivial constraints** without compromising correctness.
+- Intelligent mathematical expression parsing.
+- BODMAS-compliant expression evaluation.
+- Custom mathematical algorithms.
+- Input validation and error handling.
+- Structured computational logic and problem decomposition.
+
+**Technologies:** `C++` `Object-Oriented Programming` `Expression Parsing` `Mathematical Algorithms`
 
 ---
 
-### AI-Inspired Scientific Calculator — C++
-**Repository:** https://github.com/UMAIR7592/AI--SIENTIFIC--CALUCLATOR.git  
+### 3. Vehicle Rental Management System — C++
 
-A **scientific computation engine** capable of evaluating human-readable mathematical expressions with strict rule enforcement.
+**[View Repository →](https://github.com/UMAIR7592/Vehichle-Rental-System)**
+
+A C++ management application designed to model vehicle rental operations through structured data handling, pricing logic, and object-oriented programming.
 
 **Key Engineering Contributions**
-- Intelligent expression parsing
-- BODMAS-compliant evaluation
-- Custom mathematical algorithms
-- Comprehensive error handling and validation
 
-This project reflects strong **algorithmic reasoning** and structured problem decomposition.
+- Hierarchical vehicle and model organization.
+- Dynamic rental price calculations.
+- Damage assessment and penalty management.
+- File handling for persistent data storage.
+- Modular program structure and input validation.
 
- 
-## ⚡ Parameterized ALU Design — Verilog HDL
-
-**Repository → https://github.com/UMAIR7592/Parameterized_ARITHMETIC_LOGIC_UNIT.git**
-
-A **parameterized Arithmetic Logic Unit (ALU)** designed using Verilog HDL for FPGA-based digital systems. The design implements 16 operations across arithmetic, logical, shifting, and comparison categories through a modular hardware architecture.
-
-### Key Engineering Contributions
-
-- **Parameterized Hardware Design** — Configurable data width for reusable ALU architecture.
-- **Arithmetic Operations** — Addition, subtraction, increment, and decrement.
-- **Logical Operations** — AND, OR, XOR, NOT, NAND, NOR, and XNOR.
-- **Shift Operations** — Logical left, logical right, and arithmetic right shifting.
-- **Comparison Operations** — Signed and unsigned comparison.
-- **Status Flag Generation** — Zero, Carry, and Overflow flags.
-- **Modular RTL Architecture** — Separate functional units for structured hardware design.
-- **Simulation & Verification** — Functional testing using QuestaSim.
-
-### Core Technologies
-
-`Verilog HDL` `Xilinx Vivado` `QuestaSim` `Nexys A7 FPGA` `Digital Logic Design` `RTL Design`
-
-This project demonstrates **digital system design, hardware-level problem-solving, modular architecture, and FPGA development** through a configurable 16-operation ALU.
+**Technologies:** `C++` `OOP` `File Handling` `Data Management`
 
 ---
 
-## GitHub Metrics
+### 4. Three-Player Tic-Tac-Toe Engine — C++
 
-<img height="200" align="center" src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=UMAIR7592&theme=transparent" />
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=UMAIR7592&theme=transparent" />
+**[View Repository →](https://github.com/UMAIR7592/Tic-Tac-Toe-Game-3-players)**
+
+An extended implementation of the classical Tic-Tac-Toe game, redesigned to support three players through customized game-state management and winning conditions.
+
+**Key Engineering Contributions**
+
+- Three-player turn management.
+- Custom game-state evaluation.
+- Input validation and control flow.
+- Win and draw detection logic.
+- Structured implementation of game rules.
+
+**Technologies:** `C++` `Game Logic` `Algorithm Design` `Input Validation`
+
+---
+
+## GitHub Overview
+
+<div align="center">
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=UMAIR7592&theme=transparent" alt="GitHub Statistics" />
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=UMAIR7592&theme=transparent" alt="GitHub Profile Summary" />
+
+</div>
 
 ---
 
 ## Current Technical Focus
 
-- Strengthening theoretical foundations in Machine Learning
-- Designing logic-centric AI systems
-- Improving algorithmic efficiency and correctness
-- Transitioning AI solutions toward production readiness
-- Studying Explainable AI and model interpretability
+- Strengthening foundations in Machine Learning and Deep Learning.
+- Understanding and implementing core ML algorithms.
+- Improving algorithmic efficiency and software design.
+- Exploring neural networks and intelligent systems.
+- Developing practical projects using Python and C++.
+- Expanding knowledge of digital hardware and computer architecture.
 
 ---
 
-## Professional Collaboration
+## Collaboration & Professional Interests
 
-I am open to collaboration on:
-- Artificial Intelligence and Machine Learning systems
-- Research-oriented engineering projects
-- Algorithm-intensive software development
-- Intelligent automation solutions
-- Open-source AI initiatives
+I am interested in collaborating on projects involving:
 
-**Email:** ui9090er@gmail.com  
-**LinkedIn:** https://www.linkedin.com/in/umair-me
+- Artificial Intelligence and Machine Learning.
+- Data-driven and intelligent applications.
+- Algorithm-focused software development.
+- Research-oriented engineering projects.
+- Open-source software and AI initiatives.
+
+**Contact:** [2025sai090@student.uet.edu.pk](mailto:2025sai090@student.uet.edu.pk)  
+**LinkedIn:** [linkedin.com/in/umair-me](https://www.linkedin.com/in/umair-me/)  
+**GitHub:** [github.com/UMAIR7592](https://github.com/UMAIR7592)
 
 ---
 
-*Engineering intelligent systems with precision, discipline, and intent.*
+<div align="center">
+
+*Building intelligent solutions through algorithms, engineering, and continuous learning.*
+
+</div>
