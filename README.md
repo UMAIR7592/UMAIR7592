@@ -117,7 +117,7 @@ This project reflects strong **algorithmic reasoning** and structured problem de
  
 ## ⚡ Parameterized ALU Design — Verilog HDL
 
-**[View Repository → https://github.com/UMAIR7592/Parameterized_ARITHMETIC_LOGIC_UNIT.git]**
+**Repository → https://github.com/UMAIR7592/Parameterized_ARITHMETIC_LOGIC_UNIT.git**
 
 A **parameterized Arithmetic Logic Unit (ALU)** designed using Verilog HDL for FPGA-based digital systems. The design implements 16 operations across arithmetic, logical, shifting, and comparison categories through a modular hardware architecture.
 
@@ -137,8 +137,6 @@ A **parameterized Arithmetic Logic Unit (ALU)** designed using Verilog HDL for F
 `Verilog HDL` `Xilinx Vivado` `QuestaSim` `Nexys A7 FPGA` `Digital Logic Design` `RTL Design`
 
 This project demonstrates **digital system design, hardware-level problem-solving, modular architecture, and FPGA development** through a configurable 16-operation ALU.
-
-[![GitHub Repository](https://github.com/UMAIR7592/Parameterized_ARITHMETIC_LOGIC_UNIT.git)]
 
 ---
 
